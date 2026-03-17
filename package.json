@@ -1,10 +1,31 @@
 {
   "name": "armansingh",
   "version": "1.0.1",
+  "description": "CLI-based portfolio of Arman Singh (run with npx armansingh)",
+  "main": "bin/index.js",
   "bin": {
     "armansingh": "./bin/index.js"
   },
   "type": "commonjs",
+  "keywords": [
+    "cli",
+    "portfolio",
+    "npx",
+    "nodejs",
+    "terminal",
+    "developer"
+  ],
+  "author": "Arman Singh",
+  "license": "MIT",
+  "files": [
+    "bin",
+    "commands",
+    "utils",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=14"
+  },
   "dependencies": {
     "boxen": "^5.1.2",
     "chalk": "^4.1.2",
