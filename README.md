@@ -2,11 +2,14 @@
 
 Run my portfolio directly in your terminal.
 
+---
+
 ## ⚡ Usage
 
 ```bash
 npx armansingh
 ```
+---
 
 ## 🎯 Features
 
@@ -14,6 +17,8 @@ npx armansingh
 * Quick access to About, Projects, Contact
 * GitHub stats integration
 * Clean terminal UI with colors & animations
+
+---
 
 ## 📦 Commands
 
@@ -24,6 +29,7 @@ npx armansingh projects
 npx armansingh contact
 npx armansingh stats
 ```
+---
 
 ## 🛠️ Tech Stack
 
@@ -33,9 +39,11 @@ npx armansingh stats
 * Boxen
 * Figlet
 
+---
+
 ## 📸 Preview
 
-(will add GIF or screenshot here later)
+![preview img](img/image.png)
 
 
 ⭐ If you like this, consider giving it a star!
