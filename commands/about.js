@@ -8,7 +8,7 @@ module.exports = function () {
     chalk.white("Passionate about building real-world applications"),
     chalk.white("that sit at the intersection of ML and great UX.\n"),
     `${chalk.cyan("Tech")}    React · TypeScript · Python · ML Systems`,
-    `${chalk.cyan("Now")}     Building Freshstart AI`,
+    `${chalk.cyan("Now")}     Building buzz-social, handwriting to text model`,
     `${chalk.cyan("Open to")} Internships · Collabs · Cool projects`,
   ].join("\n");
 
