@@ -1,6 +1,6 @@
 {
   "name": "armansingh",
-  "version": "1.0.3",
+  "version": "1.1.0",
   "description": "CLI-based portfolio of Arman Singh (run with npx armansingh)",
   "main": "bin/index.js",
   "bin": {
