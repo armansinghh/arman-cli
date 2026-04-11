@@ -1,11 +1,20 @@
 const chalk = require("chalk");
+const boxen = require("boxen");
 
 module.exports = function () {
-  console.log(chalk.green(`
-📫 Contact:
+  const content = [
+    chalk.bold.white("Let's connect 👋\n"),
+    `${chalk.green("GitHub")}     https://github.com/armansinghh`,
+    `${chalk.green("Portfolio")}  https://armansingh.me`,
+    `${chalk.green("Email")}      armansingh6692@gmail.com`,
+  ].join("\n");
 
-GitHub: https://github.com/armansinghh
-Portfolio: https://armansingh.com
-Email: armansingh6692@gmail.com
-`));
+  console.log(
+    boxen(content, {
+      padding: 1,
+      margin: { top: 0, bottom: 1, left: 1, right: 1 },
+      borderStyle: "round",
+      borderColor: "green",
+    })
+  );
 };
